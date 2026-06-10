@@ -173,7 +173,7 @@ export default function Home() {
         <nav className="flex justify-between items-center p-6 border-b border-white/10 backdrop-blur-md">
 
           <h1 className="text-xl font-bold">
-            Tushar Gupta
+            Portfolio
           </h1>
 
           <a
